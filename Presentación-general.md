@@ -14,8 +14,9 @@ Objetivos específicos
 * Configuración de un sistema convertidor de señales análogas a digitales.
 * Implementación en pantalla la traducción de cada señal.
 
+
 Resumen
 
-
+hhdfheo
 Introducción
 

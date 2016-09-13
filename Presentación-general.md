@@ -1,5 +1,8 @@
 **Guante electrónico traductor del lenguaje de señas**
 
+**Abstract**
+this priyect
+
 **Objetivos**
 
 Objetivo general
@@ -29,6 +32,24 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
 
 **Especificaciones y requerimientos del sistema**
 
+*  Se requiere implementar un guante electrónico con las siguiente características:
+
+
+   1. Capaz de captar el movimiento de los dedos y de las manos.
+   2. Capaz de identificar los caracteres o palabras básicas mediante la decodificación.
+   3. Se comunique con un dispositivo móvil a través de wifi. 
+   4. Operar en un rango de temperatura entre 0 y 37 grados celsius. 
+   5. Capaz de emitir la traducción a un dispositivo externo asequible para el usuario. 
+   6. El sistema contará con dos estados, los cuales son: encendido y apagado (ON − OFF).
+   7. Durante el estado apagado se espera que el dispositivo no tenga ningún consumo de energía.
+   8.
+
+*  Especificaciones del sistema:
+
 **Módulos externos**
+
+**Secciones HW/SW**
+
+**Cronograma**
 
 

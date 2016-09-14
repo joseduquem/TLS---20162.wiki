@@ -1,0 +1,1 @@
+![Diagrama funcional TIMER](https://github.com/joseduquem/TLS---20162/blob/master/Diagramas%20Funcionales/TIMER.jpeg)

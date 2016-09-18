@@ -43,7 +43,8 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
    5. Capaz de emitir la traducción a un dispositivo externo asequible para el usuario. 
    6. El sistema contará con dos estados, los cuales son: encendido y apagado (ON − OFF).
    7. Durante el estado apagado se espera que el dispositivo no tenga ningún consumo de energía.
-   8.
+   8. En el estado $ON$ se espera que el dispositivo reciba y emita las señales necesarias para conseguir una     correcta traducción.
+   9. El dispositivo se diseñará con el fin de que sea adaptado a la mano de un adulto. 
 
 *  Especificaciones del sistema:
 

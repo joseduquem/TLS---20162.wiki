@@ -51,6 +51,8 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
 
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
 
+![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
+
 **Módulos externos**
 
 **Secciones HW/SW**

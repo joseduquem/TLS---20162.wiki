@@ -55,6 +55,9 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
 *  Diagramas de bloques:
 ![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)
 
+Para la comunicación entre el dispositivo y el guante tendremos un módulo wi-fi ESP8266, el cuál es el siguiente:
+![ESP8266](http://rubensm.com/wp-content/uploads/2015/01/esp8266.jpg)
+
 Diagrama estructural del sistema
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
 

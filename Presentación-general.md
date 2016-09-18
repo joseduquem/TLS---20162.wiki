@@ -1,7 +1,7 @@
 **Guante electrónico traductor del lenguaje de señas**
 
 **Abstract**
-this priyect
+This project involves the implementation of an electronic glove, which will be able to detect, analyze and translate the movements of the fingers, to finally send via wifi to a mobile device such translation.
 
 **Objetivos**
 
@@ -19,6 +19,7 @@ Objetivos específicos
 
 
 **Resumen**
+Este proyecto consiste en la implementación de un guante electrónico, el cual será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviar a través de wifi a un dispositivo móvil dicha traducción.   
 
 
 **Introducción**

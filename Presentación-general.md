@@ -46,14 +46,22 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
    8. En el estado ON se espera que el dispositivo reciba y emita las señales necesarias para conseguir una     correcta traducción.
    9. El dispositivo se diseñará con el fin de que sea adaptado a la mano de un adulto. 
 
-*  Especificaciones del sistema: 
+*  Funcionamiento:
+
+   1. El dispositivo se prenderá desde la aplicación móvil. 
+   2. A demás tendrá un pulsador en el guante para desde allí poder indicarle el momento de iniciar y terminar la transacción. 
+   3. Los datos serán mostrados en una pantalla.
+
+*  Diagramas de bloques:
+![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)
+
+**Módulos externos**
+
 ![Diagrama funcional UART](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/Diagrama%20funcional%20UART.jpg)
 
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
 
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
-
-**Módulos externos**
 
 **Secciones HW/SW**
 

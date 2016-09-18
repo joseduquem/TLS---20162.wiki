@@ -49,6 +49,8 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
 *  Especificaciones del sistema: 
 ![Diagrama funcional UART](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/Diagrama%20funcional%20UART.jpg)
 
+![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
+
 **Módulos externos**
 
 **Secciones HW/SW**

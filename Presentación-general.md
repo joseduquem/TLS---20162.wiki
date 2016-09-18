@@ -55,10 +55,18 @@ sea capaz de identificar el lenguaje de señas y que después reproduzca las pal
 *  Diagramas de bloques:
 ![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)
 
+Diagrama estructural del sistema
+![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
+
+Diagrama de funcionamiento. 
+![Diagrama funcional](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1114/6880890/1.png)
+
+
 **Módulos externos**
 
 ![Diagrama funcional UART](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/Diagrama%20funcional%20UART.jpg)
 
+Diagrama estructural del sistema
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
 
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)

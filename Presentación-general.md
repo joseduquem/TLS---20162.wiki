@@ -78,6 +78,6 @@ Diagrama estructural del sistema
 
 **Cronograma**
 
-![crono](file:///home/anderson/Descargas/1474864334665268.PNG)
+![crono](http://www.fotoefectos.com/images/201609/26/fotoefectos.com__final_2183194638715_.jpg?act=59)
 
 

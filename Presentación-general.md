@@ -77,5 +77,9 @@ Diagrama estructural del sistema
 **Secciones HW/SW**
 
 **Cronograma**
+ 
+**Protocolos de comunicación**
+Bus I2C...
+
 
 

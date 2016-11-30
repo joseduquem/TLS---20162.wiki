@@ -7,14 +7,15 @@ This project involves the implementation of an electronic glove, which will be a
 
 Objetivo general
 
-* Análisis, diseño e implementación de un guante electrónico con el cual se pueda traducir los movimientos del lenguaje de señas para facilitar la comunicación con las personas privadas físicamente de la facultad del hablar.
+* Análisis, diseño e implementación de un guante electrónico con el cual se pueda traducir los movimientos del lenguaje de señas a uno universal (alfabético) para facilitar la comunicación con las personas privadas físicamente de la facultad del hablar.
 
 Objetivos específicos
 * Implementación de los protocolos de comunicación UART e I2C.
-* Análisis de sensores de flexión y acelerómetros.
-* Programar la respuesta necesaria para cada señal emitida por el sensor según su posición.
-* Implementar un código, en el cual se guardará cada movimiento y su correspondiente significado.
+* Análisis de sensores de flexión, ADC y acelerómetros.
 * Configuración de un sistema convertidor de señales análogas a digitales.
+* Programar la respuesta necesaria para cada señal emitida por el sensor según su posición.
+* Implementar una codificación, en la cual se comparará la señal con su correspondiente significado.
+* Emitir por medio de un módulo wifi a un dipositivo de impresión los códigos generados.
 * Implementación en pantalla la traducción de cada señal.
 
 
@@ -41,8 +42,9 @@ Por consiguiente, la comunicación con las personas que presentan problemas de c
 
 **Descripción del problema**
 
-El proyecto consiste en la creación de un sistema, el cual sea capaz de mejorar la comunicación con las personas que tienen discapacidad para comunicarse verbalmente. Para esto se busca crear un dispositivo que
-sea capaz de identificar el lenguaje de señas y que después reproduzca las palabras en un dispositivo móvil.
+El proyecto consiste en la creación de un sistema (guante), el cual sea capaz de mejorar la comunicación con las personas que tienen discapacidad para comunicarse verbalmente. Para esto se busca crear un dispositivo que identifique el lenguaje de señas y que después reproduzca las palabras y letras en un dispositivo móvil.
+
+![Prototipo](https://blog.arduino.cc/wp-content/uploads/2014/07/robot_hand_1.jpg)
 
 **Especificaciones y requerimientos del sistema**
 

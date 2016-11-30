@@ -19,13 +19,21 @@ Objetivos específicos
 
 
 **Resumen**
-Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación I2C. 
+Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital  todo ello por medio de un protocolo de comunicación I2C. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación UART. 
 
 
 De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción.   
 
 
 **Introducción**
+La incomunicación es uno de los mayores problemas a los que se puede enfrentar una persona, sobre todo en el caso de los individuos que la sufren y son conscientes de ello.
+
+Podemos encontrarnos personas que poseen difictultades en el lenguaje oral, debido a trastornos en su aparato fonoarticulatorio a consecuencia de:
+* Sordera
+* Afasia
+* Autismo
+* Discapacidad intelectual
+* Paralisis cerebral infantil
 
 La comunicación con las personas que presentan problemas del habla siempre se ha visto dificultado, esto debido a que la lengua de señas es compleja y no todas las personas lo entienden, por lo cual se busca crear un dispositivo que sea capaz de traducir este lenguaje y así poder mejorar la comunicación con ellas.
 

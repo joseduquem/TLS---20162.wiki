@@ -35,7 +35,9 @@ Podemos encontrarnos personas que poseen difictultades en el lenguaje oral, debi
 * Discapacidad intelectual
 * Paralisis cerebral infantil
 
-La comunicación con las personas que presentan problemas del habla siempre se ha visto dificultado, esto debido a que la lengua de señas es compleja y no todas las personas lo entienden, por lo cual se busca crear un dispositivo que sea capaz de traducir este lenguaje y así poder mejorar la comunicación con ellas.
+La discapacidad auditiva y oral es realmente un gran problema para la persona que lo padese al momento de desarrollarse e integrarse con, y, a la sociedad, partiendo de problemas tan complejos como el hecho de que no existan, por lo menos en nuestro país, instituciones expecializadas y absequibles para que los niños con tal discapacidad puedan recibir una optima educación. 
+
+Por consiguiente, la comunicación con las personas que presentan problemas de comunicación siempre se ha visto dificultado, esto debido a que el lenguaje de señas es complejo, o por lo menos la demanda no es tan alta como para general programas que insentiven el estudio y aprendizaje de este, y no todas las personas lo entienden, por lo cual pretendemos crear un dispositivo que sea capaz de traducir este lenguaje y así poder mejorar la comunicación con muchas personas que padesen tal inconveniente de habla.
 
 **Descripción del problema**
 

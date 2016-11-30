@@ -19,7 +19,10 @@ Objetivos específicos
 
 
 **Resumen**
-Este proyecto consiste en la implementación de un guante electrónico, el cual será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviar a través de wifi a un dispositivo móvil dicha traducción.   
+Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación I2C. 
+
+
+De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción.   
 
 
 **Introducción**

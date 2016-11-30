@@ -47,6 +47,8 @@ El proyecto consiste en la creación de un sistema (guante), el cual sea capaz d
 ![Prototipo](https://blog.arduino.cc/wp-content/uploads/2014/07/robot_hand_1.jpg)
 
 **Especificaciones y requerimientos del sistema**
+A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánico y el usuario deberá entrelazar la comunicación entre el guante y el dispositivo móvil simplemente entrando a la plicación y presionando play. Una vez en la aplicación y prendido el dispositivo, se empezará a recibir señales (letras)
+
 
 *  Se requiere implementar un guante electrónico con las siguiente características:
 

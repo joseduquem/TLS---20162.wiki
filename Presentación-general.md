@@ -50,13 +50,13 @@ El proyecto consiste en la creación de un sistema (guante), el cual sea capaz d
 A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánico y el usuario deberá entrelazar la comunicación entre el guante y el dispositivo móvil simplemente entrando a la plicación y presionando play. Una vez en la aplicación y prendido el dispositivo, se empezará a recibir señales (letras)
 
 
-*  Se requiere implementar un guante electrónico con las siguiente características:
+*  Se requiere implementar un guante electrónico con las siguiente características operativas:
 
 
    1. Capaz de captar el movimiento de los dedos y de las manos.
    2. Capaz de identificar los caracteres o palabras básicas mediante la decodificación.
    3. Se comunique con un dispositivo móvil a través de wifi. 
-   4. Operar en un rango de temperatura entre 0 y 37 grados celsius. 
+   4. Operar en un rango de temperatura entre 0 y 45 grados celsius. 
    5. Capaz de emitir la traducción a un dispositivo externo asequible para el usuario. 
    6. El sistema contará con dos estados, los cuales son: encendido y apagado (ON − OFF).
    7. Durante el estado apagado se espera que el dispositivo no tenga ningún consumo de energía.
@@ -67,7 +67,10 @@ A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánic
 
    1. El dispositivo se prenderá desde la aplicación móvil. 
    2. A demás tendrá un pulsador en el guante para desde allí poder indicarle el momento de iniciar y terminar la transacción. 
-   3. Los datos serán mostrados en una pantalla.
+   3. Se realizará una codificación de las señales y posteriormente asignarles un valor (letra) definido.
+   4. Habrá un límite o rango de tiempo durante en cual el dispositivo tomará, analizará y enviará la señal en la que se encuentren los sensores. En los otros instantes, por supuesto, no se emitirá nada; y si durante el tiempo de enviar hay un simbolo que al compararlo no corresponde con uno conocido, este no se enviará.  
+   5. Se programará un algoritmo para comparar las señales de entrada (codificadas) con las previamente guardadas. 
+   6. Los datos serán mostrados en una pantalla.
 
 *  Diagramas de bloques:
 ![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)

@@ -87,8 +87,10 @@ Diagrama de funcionamiento.
 **Hardware**
 Los perifericos que implementaremos con tal de que funcione correstamente nuestro proyecto, teneindo como procesador principal al lm32 son los siguientes:
 * ESP8266: Para este módulo de wifi es necesario implementar el protocolo UART para la transmición de datos desde la Nexys4 hasta el dispositivo móvil. Como sus siglas en inglés lo indican, éste es un sistema para transmisión y recepción de datos de forma serial y asíncrona. Los buses de transmisión tipo UART cuentan con 3 pistas fundamentales; una de transmisión, una de recepcion y otra de tierra.
+![PERIFÉRICO](http://rubensm.com/wp-content/uploads/2015/01/esp8266.jpg)
 
 * ADS1115: es un convertidor de análogo a digital con 16 bits de resolución ofrecidos en un paquete QFN-10 ultra-pequeño. Los datos se transfieren a través de una interfaz serie compatible con I2C; Se pueden seleccionar cuatro direcciones de esclavos I2C. Funciona desde una sola fuente de alimentación que varía de 2.0V a 5.5V. Dicho convetidor ofrece rangos de entrada desde tan sólo ± 256mV, permitiendo medir grandes y pequeñas señales con alta resolución. El ADS1115 también cuenta con un multiplexor de entrada (MUX) que proporciona dos entradas diferenciales o cuatro de un solo extremo. Funciona en modo de conversión continua o en un modo de disparo único que se apaga automáticamente después de una conversión y reduce considerablemente el consumo de corriente durante los períodos de inactividad.
+![PERIFÉRICO](https://cdn-learn.adafruit.com/guides/images/000/000/145/medium800/ADC1115_LRG.jpg?1448301065)
 
 **Módulos externos**
 

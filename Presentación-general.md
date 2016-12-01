@@ -122,9 +122,11 @@ Los periféricos que implementaremos con tal de que funcione correctamente nuest
 Diagrama estructural del sistema
 ![Whisbone](https://github.com/joseduquem/TLS---20162/blob/master/whisbone.png)
 
+
+
+*Timer: Este protocolo permite realizar modificaciones en el tiempo en el que opera el lm32,para esto el protocolo consta de seis registros lo cuales pueden ser modificados y leidos por el procesador,para poder modificer los registros se es necesario de una señal la cual indique la direccion del registro al cual se quiere ingresar.  
+
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
-
-
 **Protocolos de comunicación**
 * I2C: es un bus serie de datos desarrollado en 1982 por Philips Semiconductors (hoy NXP Semiconductors). Se utiliza principalmente internamente para la comunicación entre diferentes partes de un circuito, por ejemplo, entre un controlador y circuitos periféricos integrados.
 

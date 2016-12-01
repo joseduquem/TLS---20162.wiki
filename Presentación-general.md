@@ -127,9 +127,9 @@ Diagrama estructural del sistema
 **Protocolos de comunicación**
 * I2C: es un bus serie de datos desarrollado en 1982 por Philips Semiconductors (hoy NXP Semiconductors). Se utiliza principalmente internamente para la comunicación entre diferentes partes de un circuito, por ejemplo, entre un controlador y circuitos periféricos integrados.
 
-El protocolo Inter-Integrated Circuits funciona mediante el principio maestro - esclavo y dos líneas de señal. Se requiere conectar el bus de datos (SDA) y el bus de reloj (SCL) a una resistencia de pull - up, esto debido a que es indispensable obtener una buena lectura del nivel alto en ambos escenarios. El funcionamiento del protocolo se basa en el envío de bits de forma sincronizada con la señal de reloj, esta oscila entre los 10 KHz y los 100 KHz para propósitos generales.
+ El protocolo Inter-Integrated Circuits funciona mediante el principio maestro - esclavo y dos líneas de señal. Se requiere conectar el bus de datos (SDA) y el bus de reloj (SCL) a una resistencia de pull - up, esto debido a que es indispensable obtener una buena lectura del nivel alto en ambos escenarios. El funcionamiento del protocolo se basa en el envío de bits de forma sincronizada con la señal de reloj, esta oscila entre los 10 KHz y los 100 KHz para propósitos generales.
 
-La secuencia que debe seguirse para la Lectura / Escritura de los datos es la siguiente:
+ La secuencia que debe seguirse para la Lectura / Escritura de los datos es la siguiente:
 1. Enviar el bit de inicio: la señal de inicio de transmisión se dá cuando el reloj mantiene un estado alto y el bus de datos, en un estado alto actual, cae a estado bajo.
 
 2. Envío de la dirección del esclavo: se envían 7 o 10 bits de direccionamiento, los cuales indican cual es el dispositivo esclavo. 
@@ -144,9 +144,16 @@ La secuencia que debe seguirse para la Lectura / Escritura de los datos es la si
 
 7. Envío del bit de parada: El bit de parada se indica , nuevamente, con la señal de reloj en estado alto de forma permanente. El bus de datos muestra un flanco de subida.
 
+![I2C](http://www.best-microcontroller-projects.com/images/i2c-tutorial-typical-signals.png)
+
+De esta forma, se tiene un tamaño predefinido por cada secuencia (según se necesite un direccionamiento de 7 o de 10 bits).
 
 
-* UART: 
+
+* UART: Transmisor-Receptor Asíncrono Universal, es el dispositivo que controla los puertos y dispositivos serie. Se encuentra integrado en la placa base o en la tarjeta adaptadora del dispositivo. UART se basa en una útil y simple interfaz de comunicación serie, es muy común, y sirve como base en muchos protocolos de comunicación. Su canal de comunicación es en una sola via en el que un extremo recibe y el otro transmite, las unidades de datos básicos transferidos son bytes (8 bits). Cada byte viaja en el cable precedido por un bit de inicio (0) y un bit de paridad (1), este último opcional. Por lo tanto, cada byte (8 bits) esta representado por 10 a 12 bits en el cable, y los bytes son enviados uno tras otro. Cuando la entrada está disponible, esta a nivel lógico alto.la velocidad de transmisión mas comunes son 9600, 19200, 38400, 113200, entre otras.   
+
+![UART](http://www.elecfans.com/article/UploadPic/2009-3/2009331221656691.gif)
+
 
 **Costos de producción**
 

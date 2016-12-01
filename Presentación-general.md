@@ -73,7 +73,7 @@ A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánic
    6. Los datos serán mostrados en una pantalla.
 
 *  Diagramas de cajas:
-![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)
+![Caja negra](https://github.com/joseduquem/TLS---20162/blob/master/traductor.png)
 
 
 Diagrama estructural del sistema

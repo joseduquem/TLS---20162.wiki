@@ -3,6 +3,14 @@
 **Abstract**
 This project involves the implementation of an electronic glove, which will be able to detect, analyze and translate the movements of the fingers, to finally send via wifi to a mobile device such translation.
 
+**Resumen**
+Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital  todo ello por medio de un protocolo de comunicación I2C. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación UART. 
+
+
+De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción. 
+
+Para la implementación física del proyecto, se hará uso de una Nexys4, la cual llevará embebido el procesador LM32 y la descripción en hardware de algunos periféricos que ayudaran a realizar todas las funciones que se han especificado. Este tema se tratará más adelante.  
+
 **Objetivos**
 
 Objetivo general
@@ -19,13 +27,7 @@ Objetivos específicos
 * Implementación en pantalla la traducción de cada señal.
 
 
-**Resumen**
-Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital  todo ello por medio de un protocolo de comunicación I2C. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación UART. 
 
-
-De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción. 
-
-Para la implementación física del proyecto, se hará uso de una Nexys4, la cual llevará embebido el procesador LM32 y la descripción en hardware de algunos periféricos que ayudaran a realizar todas las funciones que se han especificado. Este tema se tratará más adelante.  
 
 
 **Introducción**

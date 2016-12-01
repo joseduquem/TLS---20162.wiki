@@ -116,7 +116,7 @@ Los perifericos que implementaremos con tal de que funcione correstamente nuestr
 
 **Módulos externos**
 
-![Diagrama funcional UART](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/Diagrama%20funcional%20UART.jpg)
+
 
 Diagrama estructural del sistema
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
@@ -130,19 +130,19 @@ Diagrama estructural del sistema
  El protocolo Inter-Integrated Circuits funciona mediante el principio maestro - esclavo y dos líneas de señal. Se requiere conectar el bus de datos (SDA) y el bus de reloj (SCL) a una resistencia de pull - up, esto debido a que es indispensable obtener una buena lectura del nivel alto en ambos escenarios. El funcionamiento del protocolo se basa en el envío de bits de forma sincronizada con la señal de reloj, esta oscila entre los 10 KHz y los 100 KHz para propósitos generales.
 
  La secuencia que debe seguirse para la Lectura / Escritura de los datos es la siguiente:
-1. Enviar el bit de inicio: la señal de inicio de transmisión se dá cuando el reloj mantiene un estado alto y el bus de datos, en un estado alto actual, cae a estado bajo.
+ 1. Enviar el bit de inicio: la señal de inicio de transmisión se dá cuando el reloj mantiene un estado alto y el bus de datos, en un estado alto actual, cae a estado bajo.
 
-2. Envío de la dirección del esclavo: se envían 7 o 10 bits de direccionamiento, los cuales indican cual es el dispositivo esclavo. 
+ 2. Envío de la dirección del esclavo: se envían 7 o 10 bits de direccionamiento, los cuales indican cual es el dispositivo esclavo. 
 
-3. Bit R/W: se envía un bit que indica si el dato es de lectura (R = 1) o escritura (W = 0).
+ 3. Bit R/W: se envía un bit que indica si el dato es de lectura (R = 1) o escritura (W = 0).
 
-4. Bit ACK: Bit de reconocimiento de datos. Dependiendo si el Maestro transmite datos (Write) o  los recibe del esclavo (Read), este bit es enviado por uno u otro. Este bit será de 0 si el envío de datos ha sido correcto, y de 1 en caso contrario.
+ 4. Bit ACK: Bit de reconocimiento de datos. Dependiendo si el Maestro transmite datos (Write) o  los recibe del esclavo (Read), este bit es enviado por uno u otro. Este bit será de 0 si el envío de datos ha sido correcto, y de 1 en caso contrario.
 
-5. Envío del dato: Generalmente se envían 8 bits en cada secuencia. Para palabras más largas, es necesario enviar 2 o más secuencias similares.
+ 5. Envío del dato: Generalmente se envían 8 bits en cada secuencia. Para palabras más largas, es necesario enviar 2 o más secuencias similares.
 
-6. Segundo bit de ACK.
+ 6. Segundo bit de ACK.
 
-7. Envío del bit de parada: El bit de parada se indica , nuevamente, con la señal de reloj en estado alto de forma permanente. El bus de datos muestra un flanco de subida.
+ 7. Envío del bit de parada: El bit de parada se indica , nuevamente, con la señal de reloj en estado alto de forma permanente. El bus de datos muestra un flanco de subida.
 
 ![I2C](http://www.best-microcontroller-projects.com/images/i2c-tutorial-typical-signals.png)
 
@@ -152,7 +152,7 @@ De esta forma, se tiene un tamaño predefinido por cada secuencia (según se nec
 
 * UART: Transmisor-Receptor Asíncrono Universal, es el dispositivo que controla los puertos y dispositivos serie. Se encuentra integrado en la placa base o en la tarjeta adaptadora del dispositivo. UART se basa en una útil y simple interfaz de comunicación serie, es muy común, y sirve como base en muchos protocolos de comunicación. Su canal de comunicación es en una sola via en el que un extremo recibe y el otro transmite, las unidades de datos básicos transferidos son bytes (8 bits). Cada byte viaja en el cable precedido por un bit de inicio (0) y un bit de paridad (1), este último opcional. Por lo tanto, cada byte (8 bits) esta representado por 10 a 12 bits en el cable, y los bytes son enviados uno tras otro. Cuando la entrada está disponible, esta a nivel lógico alto.la velocidad de transmisión mas comunes son 9600, 19200, 38400, 113200, entre otras.   
 
-![UART](http://www.elecfans.com/article/UploadPic/2009-3/2009331221656691.gif)
+![Diagrama funcional UART](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/Diagrama%20funcional%20UART.jpg)
 
 
 **Costos de producción**

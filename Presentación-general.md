@@ -158,13 +158,6 @@ De esta forma, se tiene un tamaño predefinido por cada secuencia (según se nec
 
 **Costos de producción**
 
- 1. Elementos
- 2. Costos de personal
- 3.  Otros
-
- * Valor del producto final
- * Duración del producto
-
 | Materiales| Costo          |
 | ------------- |:-------------:| 
 | Sensores de Flexión      | 144.450 | 

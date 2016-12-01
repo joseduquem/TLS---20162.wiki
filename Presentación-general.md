@@ -165,11 +165,13 @@ De esta forma, se tiene un tamaño predefinido por cada secuencia (según se nec
  * Valor del producto final
  * Duración del producto
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Materiales| Costo          |
+| ------------- |:-------------:| 
+| Sensores de Flexión      | 144.450 | 
+| ESP8266      | 13.000      |
+| ADS1115 | 20.000     |
+| Otros | 50.000 |
+| Total | 227450 |
  
 
 **Cronograma**

@@ -23,7 +23,9 @@ Objetivos específicos
 Este documento pretendemos exponer metódicamente, y el análisis  general, de nuestro proyecto que consiste en la implementación de un guante electrónico que contará con sensores de flexión (resistivos), los cuales al doblarsen con el movimiento de los dedos tendrán dierentes valores de resistencia. Una vez que se tenga lo anterior, la señal se enviará a un dispositivo que convertirá la señal, que es análoga, a digital  todo ello por medio de un protocolo de comunicación I2C. Después de tener la señal deigital se emitirá a la Nexys4 y allí se codificará y posteriormente se comparará con los carácteres que pretendemos evidenciar (alfabeto); una vez hecho eso y se tenga un caracter (letra) viable se envirá a un dispositivo móvil o un computador por medio de wifi a través de un bus de comunicación UART. 
 
 
-De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción.   
+De forma general el dispositivo será capaz de detectar, analizar y traducir los movimientos de los dedos, para finalmente enviarlos a través de wifi a un dispositivo móvil dicha traducción. 
+
+Para la implementación física del proyecto, se hará uso de una Nexys4, la cual llevará embebido el procesador LM32 y la descripción en hardware de algunos periféricos que ayudaran a realizar todas las funciones que se han especificado. Este tema se tratará más adelante.  
 
 
 **Introducción**
@@ -83,14 +85,27 @@ Diagrama estructural del sistema
 
 Diagrama de funcionamiento. 
 ![Diagrama funcional](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1114/6880890/1.png)
+**Periféricos**
 
-**Hardware**
 Los perifericos que implementaremos con tal de que funcione correstamente nuestro proyecto, teneindo como procesador principal al lm32 son los siguientes:
 * ESP8266: Para este módulo de wifi es necesario implementar el protocolo UART para la transmición de datos desde la Nexys4 hasta el dispositivo móvil. Como sus siglas en inglés lo indican, éste es un sistema para transmisión y recepción de datos de forma serial y asíncrona. Los buses de transmisión tipo UART cuentan con 3 pistas fundamentales; una de transmisión, una de recepcion y otra de tierra.
 ![PERIFÉRICO](http://rubensm.com/wp-content/uploads/2015/01/esp8266.jpg)
 
 * ADS1115: es un convertidor de análogo a digital con 16 bits de resolución ofrecidos en un paquete QFN-10 ultra-pequeño. Los datos se transfieren a través de una interfaz serie compatible con I2C; Se pueden seleccionar cuatro direcciones de esclavos I2C. Funciona desde una sola fuente de alimentación que varía de 2.0V a 5.5V. Dicho convetidor ofrece rangos de entrada desde tan sólo ± 256mV, permitiendo medir grandes y pequeñas señales con alta resolución. El ADS1115 también cuenta con un multiplexor de entrada (MUX) que proporciona dos entradas diferenciales o cuatro de un solo extremo. Funciona en modo de conversión continua o en un modo de disparo único que se apaga automáticamente después de una conversión y reduce considerablemente el consumo de corriente durante los períodos de inactividad.
 ![PERIFÉRICO](https://cdn-learn.adafruit.com/guides/images/000/000/145/medium800/ADC1115_LRG.jpg?1448301065)
+
+
+**Selescción  SW/HW**
+
+1. Elementos Hardware
+a. Módulo de comunicación I2C
+b. Módulo de comunicación UART
+
+2. Elementos Software
+a. Recepción y procesamiento de las señales de los periféricos.
+b. Codificación de las señales recibidas.
+c. Comparación y generación de códigos universales (letras)
+d. Emisión del mensaje a un dispositivo externo. 
 
 **Módulos externos**
 
@@ -103,10 +118,12 @@ Diagrama estructural del sistema
 
 **Secciones HW/SW**
 
-**Cronograma**
+
  
 **Protocolos de comunicación**
 Bus I2C...
 
+**Costos de producción**
 
+**Cronograma**
 

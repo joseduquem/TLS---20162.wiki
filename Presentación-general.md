@@ -120,7 +120,7 @@ Los periféricos que implementaremos con tal de que funcione correctamente nuest
 
 
 Diagrama estructural del sistema
-![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
+![Whisbone](https://github.com/joseduquem/TLS---20162/blob/master/whisbone.png)
 
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
 

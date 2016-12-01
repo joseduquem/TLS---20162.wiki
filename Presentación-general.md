@@ -74,17 +74,16 @@ A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánic
    5. Se programará un algoritmo para comparar las señales de entrada (codificadas) con las previamente guardadas. 
    6. Los datos serán mostrados en una pantalla.
 
-*  Diagramas de bloques:
+*  Diagramas de cajas:
 ![Caja negra](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1946/6932017/1.png)
 
-Para la comunicación entre el dispositivo y el guante tendremos un módulo wi-fi ESP8266, el cuál es el siguiente:
-![ESP8266](http://rubensm.com/wp-content/uploads/2015/01/esp8266.jpg)
 
 Diagrama estructural del sistema
 ![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
 
 Diagrama de funcionamiento. 
 ![Diagrama funcional](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1114/6880890/1.png)
+
 **Periféricos**
 
 Los perifericos que implementaremos con tal de que funcione correstamente nuestro proyecto, teneindo como procesador principal al lm32 son los siguientes:
@@ -116,12 +115,24 @@ Diagrama estructural del sistema
 
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
 
-**Secciones HW/SW**
 
-
- 
 **Protocolos de comunicación**
-Bus I2C...
+* I2C: es un bus serie de datos desarrollado en 1982 por Philips Semiconductors (hoy NXP Semiconductors). Se utiliza principalmente internamente para la comunicación entre diferentes partes de un circuito, por ejemplo, entre un controlador y circuitos periféricos integrados.
+
+El protocolo Inter-Integrated Circuits funciona mediante el principio maestro - esclavo y dos líneas de señal. Se requiere conectar el bus de datos (SDA) y el bus de reloj (SCL) a una resistencia de pull - up, esto debido a que es indispensable obtener una buena lectura del nivel alto en ambos escenarios. El funcionamiento del protocolo se basa en el envío de bits de forma sincronizada con la señal de reloj, esta oscila entre los 10 KHz y los 100 KHz para propósitos generales.
+
+La secuencia que debe seguirse para la Lectura / Escritura de los datos es la siguiente:
+1. Enviar el bit de inicio: la señal de inicio de transmisión se dá cuando el reloj mantiene un estado alto y el bus de datos, en un estado alto actual, cae a estado bajo.
+2. Envío de la dirección del esclavo: se envían 7 o 10 bits de direccionamiento, los cuales indican cual es el dispositivo esclavo. 
+3. Bit R/W: se envía un bit que indica si el dato es de lectura (R = 1) o escritura (W = 0)
+4. Bit ACK: Bit de reconocimiento de datos. Dependiendo si el Maestro transmite datos (Write) o  los recibe del esclavo (Read), este bit es enviado por uno u otro. Este bit será de 0 si el envío de datos ha sido correcto, y de 1 en caso contrario.
+5. Envío del dato: Generalmente se envían 8 bits en cada secuencia. Para palabras más largas, es necesario enviar 2 o más secuencias similares.
+6. Segundo bit de ACK.
+7. Envío del bit de parada: El bit de parada se indica , nuevamente, con la señal de reloj en estado alto de forma permanente. El bus de datos muestra un flanco de subida.
+
+
+
+* UART: 
 
 **Costos de producción**
 

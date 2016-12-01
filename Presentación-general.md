@@ -125,6 +125,7 @@ Diagrama estructural del sistema
 
 
 *Timer: Este protocolo permite realizar modificaciones en el tiempo en el que opera el lm32,para esto el protocolo consta de seis registros lo cuales pueden ser modificados y leidos por el procesador,para poder modificer los registros se es necesario de una señal la cual indique la direccion del registro al cual se quiere ingresar.  
+  
 
 ![Timer](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Diagramas%20Funcionales/TIMER.jpeg)
 **Protocolos de comunicación**

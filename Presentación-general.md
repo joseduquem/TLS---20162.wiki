@@ -101,13 +101,17 @@ Los perifericos que implementaremos con tal de que funcione correstamente nuestr
   1. Elementos Hardware
 
       a. Módulo de comunicación I2C
+
       b. Módulo de comunicación UART
 
   2. Elementos Software
 
       a. Recepción y procesamiento de las señales de los periféricos.
+
       b. Codificación de las señales recibidas.
+
       c. Comparación y generación de códigos universales (letras)
+
       d. Emisión del mensaje a un dispositivo externo. 
 
 **Módulos externos**
@@ -127,11 +131,17 @@ El protocolo Inter-Integrated Circuits funciona mediante el principio maestro - 
 
 La secuencia que debe seguirse para la Lectura / Escritura de los datos es la siguiente:
 1. Enviar el bit de inicio: la señal de inicio de transmisión se dá cuando el reloj mantiene un estado alto y el bus de datos, en un estado alto actual, cae a estado bajo.
+
 2. Envío de la dirección del esclavo: se envían 7 o 10 bits de direccionamiento, los cuales indican cual es el dispositivo esclavo. 
-3. Bit R/W: se envía un bit que indica si el dato es de lectura (R = 1) o escritura (W = 0)
+
+3. Bit R/W: se envía un bit que indica si el dato es de lectura (R = 1) o escritura (W = 0).
+
 4. Bit ACK: Bit de reconocimiento de datos. Dependiendo si el Maestro transmite datos (Write) o  los recibe del esclavo (Read), este bit es enviado por uno u otro. Este bit será de 0 si el envío de datos ha sido correcto, y de 1 en caso contrario.
+
 5. Envío del dato: Generalmente se envían 8 bits en cada secuencia. Para palabras más largas, es necesario enviar 2 o más secuencias similares.
+
 6. Segundo bit de ACK.
+
 7. Envío del bit de parada: El bit de parada se indica , nuevamente, con la señal de reloj en estado alto de forma permanente. El bus de datos muestra un flanco de subida.
 
 

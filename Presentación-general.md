@@ -95,6 +95,9 @@ Los perifericos que implementaremos con tal de que funcione correstamente nuestr
   * ADS1115: es un convertidor de análogo a digital con 16 bits de resolución ofrecidos en un paquete QFN-10 ultra-pequeño. Los datos se transfieren a través de una interfaz serie compatible con I2C; Se pueden seleccionar cuatro direcciones de esclavos I2C. Funciona desde una sola fuente de alimentación que varía de 2.0V a 5.5V. Dicho convetidor ofrece rangos de entrada desde tan sólo ± 256mV, permitiendo medir grandes y pequeñas señales con alta resolución. El ADS1115 también cuenta con un multiplexor de entrada (MUX) que proporciona dos entradas diferenciales o cuatro de un solo extremo. Funciona en modo de conversión continua o en un modo de disparo único que se apaga automáticamente después de una conversión y reduce considerablemente el consumo de corriente durante los períodos de inactividad.
 ![PERIFÉRICO](https://cdn-learn.adafruit.com/guides/images/000/000/145/medium800/ADC1115_LRG.jpg?1448301065)
 
+ * HR9V Batería de alto rendimiento 9V 170 mAh. 
+
+![Batería](http://www.duracelldirect.es/i/products/88752-alt1.jpg)
 
 **Selescción  SW/HW**
 

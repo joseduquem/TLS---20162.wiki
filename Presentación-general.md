@@ -77,10 +77,10 @@ A grandes rasgos el dispositivo debe funcionar a partir de algún pulso mecánic
 
 
 Diagrama estructural del sistema
-![Whisbone](https://raw.githubusercontent.com/joseduquem/TLS---20162/master/Whisbone%20LM32.png)
+![Whisbone](https://github.com/joseduquem/TLS---20162/blob/master/whisbone.png)
 
 Diagrama de funcionamiento. 
-![Diagrama funcional](https://writelatex.s3.amazonaws.com/kcrpkqcgkqdd/uploads/1114/6880890/1.png)
+![Diagrama funcional](https://github.com/joseduquem/TLS---20162/blob/master/diagramadebloques.png)
 
 **Periféricos**
 

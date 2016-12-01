@@ -172,3 +172,11 @@ De esta forma, se tiene un tamaño predefinido por cada secuencia (según se nec
 
 **Cronograma**
 
+| Trabajo| semana |
+| ------------- |:-------------:| 
+| Presentación proyecto      | 3     |
+| Implementación UART|  6   |
+| Implementación Timer | 8|
+| IMplementacion I2C|13 |
+| caracterización sensores | 15|
+| Entrega proyecto|17 |
